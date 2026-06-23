@@ -1,0 +1,255 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
+
+.book-slot1 {
+  min-height: 100svh;
+  background-color: #1a1a1f;
+  padding: 22px 18px 40px;
+  font-family: "DM Sans", sans-serif;
+  color: #ffffff;
+
+  width: 420px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Header */
+.book-slot__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 26px;
+}
+
+.book-slot__back-btn {
+  position: absolute;
+  left: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #2b2b32;
+  border: none;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.book-slot__title {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  font-size: 22px;
+  margin: 0;
+}
+
+/* Section heading */
+.book-slot__section-heading {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  font-size: 21px;
+  margin: 0 0 14px;
+}
+
+/* Selected service */
+.book-slot__selection {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.book-slot__selection-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.book-slot__selection-img1 {
+  width: 96px;
+  height: 96px;
+  border-radius: 20px;
+  object-fit: cover;
+  display: block;
+}
+.book-slot__selection-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 20px;
+  object-fit: cover;
+  display: block;
+}
+
+.book-slot__selection-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+  color: #d8d8dc;
+  position: relative;
+  bottom: 28px;
+  background-color: #1a1a1f;
+  padding: 2px 6px;
+  border-radius: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.book-slot__by-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #9a9aa2;
+  height: 96px;
+}
+
+.book-slot__by-arrow {
+  opacity: 0.9;
+  stroke-width: 2;
+}
+
+.book-slot__by {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.book-slot__divider {
+  height: 1px;
+  background-color: #34343b;
+  margin: 6px 0 22px;
+}
+
+/* Dates */
+.book-slot__dates {
+  display: flex;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.book-slot__date-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 9px 2px;
+  border-radius: 12px;
+  background-color: #28282f;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.book-slot__date-card--active {
+  background-color: #4ef0e2;
+  color: #1a1a1f;
+}
+
+.book-slot__date-day {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: #b9b9c0;
+}
+
+.book-slot__date-card--active .book-slot__date-day {
+  color: #1a1a1f;
+}
+
+.book-slot__date-num {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.book-slot__date-month {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: #b9b9c0;
+}
+
+.book-slot__date-card--active .book-slot__date-month {
+  color: #1a1a1f;
+}
+
+/* Time slots */
+.book-slot__times {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px 8px;
+}
+
+.book-slot__time-btn {
+  padding: 13px 2px;
+  border-radius: 999px;
+  background-color: #28282f;
+  border: none;
+  color: #ffffff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.book-slot__time-btn--active {
+  background-color: #4ef0e2;
+  color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Proceed Button */
+.book-slot__proceed-wrap {
+  padding: 24px 0 0;
+}
+
+.book-slot__proceed-btn {
+  width: 100%;
+  padding: 16px;
+  background-color: #4ef0e2;
+  color: #1a1a1f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+}
+
+.book-slot__proceed-btn:active {
+  opacity: 0.85;
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap");
+
+/* ── Container ── */
+.booking-confirmed {
+  min-height: 100vh;
+  background-color: #1a1a1f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+  width: 420px;
+
+}
+
+body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  
+  display: flex;
+  justify-content: center;
+}
+
+
+.booking-confirmed {
+  width: 420px;
+  max-width: 420px;
+  min-height: 100vh;
+  /* rest of your existing properties stay the same */
+}
+
+
+
+
+
+
+
+
+
+
+/* ── Logo ── */
+.booking-confirmed__logo-wrap {
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.booking-confirmed__logo-svg {
+  width: 140px;
+  height: 140px;
+}
+
+.booking-confirmed__logo-text {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 500;
+  color: #4ef0e2;
+  margin: 0;
+  position: absolute;
+  bottom: 32px;
+  letter-spacing: 0.5px;
+}
+
+/* ── Message ── */
+.booking-confirmed__message {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 2px;
+  padding-bottom: 40px;
+}
+
+.booking-confirmed__line1 {
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #4ef0e2;
+  margin: 0 0 2px 0;
+}
+
+.booking-confirmed__line2 {
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #4ef0e2;
+  margin: 0 0 2px 0;
+}
+
+.booking-confirmed__line3 {
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #4ef0e2;
+  margin: 0 0 6px 0;
+}
+
+.booking-confirmed__datetime {
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #4ef0e2;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+/* ── Footer ── */
+.booking-confirmed__footer {
+  width: 100%;
+  padding-bottom: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.booking-confirmed__note {
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  color: #6b6b72;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  text-align: center;
+  margin: 0;
+}
+
+.booking-confirmed__done-btn {
+  width: 100%;
+  padding: 16px;
+  background-color: #4ef0e2;
+  color: #1a1a1f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+}
+
+.booking-confirmed__done-btn:active {
+  opacity: 0.85;
+}

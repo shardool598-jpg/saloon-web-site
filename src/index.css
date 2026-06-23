@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+
+
+
+
+.home{
+
+
+width: 393px;
+height: 852px;
+
+
+
+background-image: url("public/ChatGPT Image May 27, 2026, 03_12_09 PM.png");
+
+background-size: cover;
+
+position: relative;
+
+
+top: 37px;
+
+
+
+
+text-align: center;
+
+
+}
+
+
+
+
+
+
+
+
+
+.home h1{
+  color: white;
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: bold;
+  position: relative;
+  top: 530px;
+}
+
+.home span{
+  color: #42e8f4;
+  font-size: 24px;
+}
+
+
+.home p{
+color: white;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 149%;
+letter-spacing: 2%;
+text-align: center;
+
+position: relative;
+top: 570px;
+
+}
+
+
+
+.home button{
+
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+background: #73E4E6;
+
+line-height: 149%;
+letter-spacing: 2%;
+text-align: center;
+
+
+
+
+position: relative;
+
+
+cursor: pointer;
+
+width: 265px;
+height: 50px;
+
+top: 620px;
+
+
+
+
+border-radius: 10px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

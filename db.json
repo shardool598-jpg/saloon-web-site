@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "email": "shardul@gmail.com",
+      "password": "shardul123",
+      "id": "vpoUF3LiU0k"
+    },
+    {
+      "email": "gh@gmail.com",
+      "password": "123",
+      "id": "IzYLOZ5pcVQ"
+    },
+    {
+      "email": "fj@gmail.com",
+      "password": "123",
+      "id": "NpEseDoGJzM"
+    },
+    {
+      "email": "a@gmail.com",
+      "password": "123",
+      "id": "IsgmenMb4Wk"
+    },
+    {
+      "email": "fh@gmail.com",
+      "password": "123",
+      "id": "HT8F-XdWYeI"
+    },
+    {
+      "email": "gh1@gmail.com",
+      "password": "123",
+      "id": "oKxZf8HTtiU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
